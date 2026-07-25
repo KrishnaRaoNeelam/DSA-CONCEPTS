@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart — Cara</title>
+    <link rel="icon" href="img/logo.png" type="image/png">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="top-strip">
+        <span class="strip-shipping"><i class="fas fa-truck"></i>&nbsp; Free shipping on orders over $75</span>
+        <div class="strip-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+    </div>
+
+    <header id="header">
+        <a href="index.html" class="logo"><img src="img/logo.png" alt="Cara logo"></a>
+        <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="header-icons">
+            <a href="#" aria-label="Search"><i class="fas fa-search"></i></a>
+            <a href="cart.html" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+            <a href="#" id="mobile-menu-toggle" aria-label="Menu"><i class="fas fa-bars"></i></a>
+        </div>
+    </header>
+
+    <div id="mobile-nav-overlay">
+        <a id="mobile-nav-close"><i class="fas fa-times"></i></a>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="blog.html">Blog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+    </div>
+
+    <section id="page-banner" style="background-image:url('img/banner/b16.jpg');">
+        <div class="pb-content">
+            <h2>Your Cart</h2>
+            <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span>Cart</div>
+        </div>
+    </section>
+
+    <section class="section-p1">
+
+        <div id="cart-table-wrap">
+            <table id="cart-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="cart-body">
+                    <!-- populated by script.js -->
+                </tbody>
+            </table>
+        </div>
+
+        <div id="empty-cart-state" class="empty-cart" style="display:none;">
+            <i class="fas fa-shopping-bag"></i>
+            <h3>Your cart is empty</h3>
+            <p>Looks like you haven't added anything yet.</p>
+            <a href="shop.html" class="btn btn-accent">Continue Shopping</a>
+        </div>
+
+        <div id="cart-add">
+            <div class="coupon-box">
+                <input type="text" placeholder="Coupon code">
+                <button class="btn btn-outline-dark">Apply</button>
+            </div>
+            <div class="subtotal-box">
+                <h3>Cart Totals</h3>
+                <table>
+                    <tr>
+                        <td>Subtotal</td>
+                        <td style="text-align:right;" id="cart-subtotal">$0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Shipping</td>
+                        <td style="text-align:right;" id="cart-shipping">$0.00</td>
+                    </tr>
+                    <tr>
+                        <td>Total</td>
+                        <td style="text-align:right;" id="cart-total">$0.00</td>
+                    </tr>
+                </table>
+                <a href="#" class="btn btn-accent btn-full">Proceed To Checkout</a>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo"><img src="img/logo.png" alt="Cara logo"></a>
+                <p>Modern, everyday fashion designed to move with you — thoughtfully made, responsibly sourced.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                    <li><a href="shop.html">Best Sellers</a></li>
+                    <li><a href="shop.html">Shirts</a></li>
+                    <li><a href="shop.html">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="blog.html">Journal</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get In Touch</h4>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i> 24 Fifth Avenue, New York, NY</li>
+                    <li><i class="fas fa-phone"></i> +1 (555) 234-7890</li>
+                    <li><i class="fas fa-envelope"></i> hello@carastore.com</li>
+                </ul>
+                <div class="pay-icons">
+                    <img src="img/pay/pay.png" alt="Payment methods accepted">
+                </div>
+            </div>
+        </div>
+        <div class="legal">
+            <span>&copy; 2026 Cara Store. All rights reserved.</span>
+            <span>Privacy Policy · Terms of Service</span>
+        </div>
+    </footer>
+
+    <a id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+how to type output values for x*y in vscode
